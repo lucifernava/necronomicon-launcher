@@ -1,6 +1,7 @@
 # Necronomicón Launcher
 
 Mods accesibles para tus juegos. Antes se llamaba Gestor de mods accesible.
+In English: [README-en.md](README-en.md).
 
 Un programa gratis para Windows que te instala, actualiza y quita mods de videojuegos.
 Está hecho para usarse con teclado y lector de pantalla (NVDA): todo se alcanza sin ratón
@@ -31,7 +32,7 @@ pago. Elige "Más información" y luego "Ejecutar de todas formas".
 Si quieres asegurarte antes de que el archivo es el original, abre PowerShell en la carpeta
 donde lo bajaste y escribe esto, con el nombre de tu archivo:
 
-    Get-FileHash NecronomiconLauncher-0.8.0.zip
+    Get-FileHash NecronomiconLauncher-0.9.0.zip
 
 El resultado tiene que ser igual al código sha256 que GitHub muestra junto al archivo, en
 "Assets". Da igual si unas letras salen en mayúsculas y otras en minúsculas.
@@ -41,6 +42,12 @@ El resultado tiene que ser igual al código sha256 que GitHub muestra junto al a
 No tienes que volver aquí. El programa avisa al abrirse, eliges "Actualizar ahora" y se
 vuelve a abrir ya actualizado, con tus mods y tus opciones como los dejaste. También puedes
 buscarla tú en el menú Ayuda, "Buscar actualización del programa".
+
+## Idioma
+
+Está en español y en inglés. La primera vez usa el español si tu Windows está en español, y si
+no, el inglés. Si ya usabas el programa, sigue en español. Se cambia en el menú Ver, "Idioma del
+programa", y se nota al volver a abrirlo.
 
 ## Atajos de teclado
 
@@ -52,15 +59,16 @@ Generales:
 - Tecla de aplicaciones o Mayúsculas+F10 sobre una lista: menú con sus acciones.
 
 Pestaña Mods:
-- Alt+T: vista (Todos, Instalados, No instalados, Con actualización). Control+Mayúsculas+1 a 4: cambiar de vista directamente.
+- Alt+T: vista (Todos, Instalados, No instalados, Con actualización, Solo beta, Sin beta). Control+Mayúsculas+1 a 6: cambiar de vista directamente.
 - Alt+J: elegir el juego. Control+F o Alt+B: buscar un mod.
-- Alt+E: solo mods en español.
+- Alt+E: elegir el idioma de los mods.
 - Intro o Alt+N: información del mod.
 - Alt+I: instalar. Alt+U: actualizar. Alt+D: desinstalar.
 - Alt+R: restaurar la copia de respaldo. Alt+C: eliminar la copia de respaldo.
 - F5: buscar actualizaciones de los mods instalados.
 
 Pestaña Juegos:
+- Control+J: abrir el juego elegido.
 - F5: buscar juegos automáticamente.
 - Control+O: elegir a mano la carpeta del juego, o la imagen de disco si el juego la usa. Control+R: quitar la carpeta elegida.
 - Control+E: abrir la carpeta en el Explorador. Control+B: carpetas donde buscar.
