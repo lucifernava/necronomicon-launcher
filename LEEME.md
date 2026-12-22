@@ -1,52 +1,44 @@
 # Gestor de mods accesible
 
-Programa gratuito para Windows que instala, actualiza y desinstala mods de
-videojuegos, pensado para usarse con lector de pantalla (NVDA). Todo se maneja
-con el teclado y el programa anuncia cada resultado.
+Un programa gratis para Windows que te instala, actualiza y quita mods de videojuegos.
+Está hecho para usarse con teclado y lector de pantalla (NVDA): todo se alcanza sin ratón
+y te va diciendo qué pasa.
 
-- Busca tus juegos automáticamente (Steam, GOG, Epic y carpetas del equipo).
-- Descarga los mods de un catálogo con firma digital y comprueba la huella de
-  cada archivo antes de instalarlo.
-- Antes de cambiar un archivo del juego hace copia de seguridad. Si algo falla,
-  el juego vuelve a quedar como estaba.
-- Avisa cuando hay versiones nuevas de los mods y del propio programa.
-- Algunos mods son ports para PC que usan tu propia imagen de disco (Mario
-  Kart Wii, Melee, Tenkaichi 3, Mortal Kombat 9): el programa comprueba que
-  sea la región correcta, sin cambiarla.
+Lo que hace por ti:
 
-## Cómo descargarlo e instalarlo
+- Encuentra tus juegos de Steam, GOG y Epic, y también los que tengas sueltos en carpetas.
+- Baja los mods de un catálogo firmado y comprueba cada archivo antes de instalarlo.
+- Guarda una copia de lo que va a cambiar. Si algo sale mal, tu juego vuelve a como estaba.
+- Te avisa cuando sale una versión nueva de un mod o del programa.
+- Algunos mods son ports para PC que necesitan tu propia imagen de disco (Mario Kart Wii,
+  Melee, Tenkaichi 3, Mortal Kombat 9). El programa mira si es la región correcta y no la modifica.
 
-1. Entra en la página de versiones:
-   https://github.com/lucifernava/gestor-mods-accesible/releases/latest
-2. En la sección "Assets", descarga el archivo `GestorMods-0.6.0.zip`.
-3. (Opcional) Comprueba que el archivo es el original. Abre PowerShell en la
-   carpeta de descargas y escribe:
+## Descargarlo
 
-       Get-FileHash GestorMods-0.6.0.zip
+1. Ve a la última versión: https://github.com/lucifernava/gestor-mods-accesible/releases/latest
+2. En "Assets", baja el archivo que empieza por `GestorMods-` y termina en `.zip`.
+3. Extráelo en una carpeta tuya, por ejemplo en Documentos. En "Archivos de programa" no,
+   porque ahí no podría actualizarse solo.
+4. Entra en la carpeta `GestorMods` y abre `GestorMods.exe`.
 
-   El resultado debe ser exactamente:
+### Windows dice que protegió mi PC
 
-       8799ADBF93D3CEEBDA349B32005FE7454D1650C2A60B713344C113506EDB379B
+Puede salir la primera vez. El programa no lleva firma de editor, que es un certificado de
+pago. Elige "Más información" y luego "Ejecutar de todas formas".
 
-4. Extrae el .zip (menú contextual, "Extraer todo") en una carpeta tuya, por
-   ejemplo en Documentos. No lo pongas en "Archivos de programa": así el
-   programa puede actualizarse solo.
-5. Abre `GestorMods.exe` dentro de la carpeta `GestorMods`.
+Si quieres asegurarte antes de que el archivo es el original, abre PowerShell en la carpeta
+donde lo bajaste y escribe esto, con el nombre de tu archivo:
 
-### Actualizar el programa
+    Get-FileHash GestorMods-0.7.4.zip
 
-No hace falta volver a descargarlo. Cuando hay una versión nueva, el programa
-avisa al abrirse (también puedes buscarla en el menú Ayuda, "Buscar
-actualización del programa"). Elige "Actualizar ahora": se descarga, se
-comprueba y el programa se abre solo con la versión nueva. Tus mods, juegos y
-opciones se conservan.
+El resultado tiene que ser igual al código sha256 que GitHub muestra junto al archivo, en
+"Assets". Da igual si unas letras salen en mayúsculas y otras en minúsculas.
 
-### Aviso de Windows
+### Cuando salga otra versión
 
-El programa no tiene firma de editor (es un certificado de pago), así que la
-primera vez Windows puede mostrar "Windows protegió su PC". Para abrirlo:
-elige "Más información" y después el botón "Ejecutar de todas formas". Si no
-te fías, comprueba antes la huella como en el paso 3.
+No tienes que volver aquí. El programa avisa al abrirse, eliges "Actualizar ahora" y se
+vuelve a abrir ya actualizado, con tus mods y tus opciones como los dejaste. También puedes
+buscarla tú en el menú Ayuda, "Buscar actualización del programa".
 
 ## Atajos de teclado
 
@@ -73,9 +65,8 @@ Pestaña Juegos:
 
 ## Licencia
 
-Uso gratuito; todos los derechos reservados. No se permite copiarlo ni
-redistribuirlo. Detalles en [LICENCIA.txt](LICENCIA.txt).
+Puedes usarlo gratis, pero no copiarlo ni redistribuirlo: todos los derechos reservados.
+Los detalles están en [LICENCIA.txt](LICENCIA.txt).
 
-El programa incluye 7-Zip (licencia GNU LGPL, https://www.7-zip.org) y otros
-componentes de terceros con sus propias licencias: ver
-[TERCEROS.txt](TERCEROS.txt).
+Dentro van 7-Zip (GNU LGPL, https://www.7-zip.org) y otros componentes, cada uno con su
+licencia. Están todos en [TERCEROS.txt](TERCEROS.txt).
