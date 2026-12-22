@@ -1,4 +1,6 @@
-# Gestor de mods accesible
+# Necronomicón Launcher
+
+Mods accesibles para tus juegos. Antes se llamaba Gestor de mods accesible.
 
 Un programa gratis para Windows que te instala, actualiza y quita mods de videojuegos.
 Está hecho para usarse con teclado y lector de pantalla (NVDA): todo se alcanza sin ratón
@@ -15,11 +17,11 @@ Lo que hace por ti:
 
 ## Descargarlo
 
-1. Ve a la última versión: https://github.com/lucifernava/gestor-mods-accesible/releases/latest
-2. En "Assets", baja el archivo que empieza por `GestorMods-` y termina en `.zip`.
+1. Ve a la última versión: https://github.com/lucifernava/necronomicon-launcher/releases/latest
+2. En "Assets", baja el archivo que empieza por `NecronomiconLauncher-` y termina en `.zip`.
 3. Extráelo en una carpeta tuya, por ejemplo en Documentos. En "Archivos de programa" no,
    porque ahí no podría actualizarse solo.
-4. Entra en la carpeta `GestorMods` y abre `GestorMods.exe`.
+4. Entra en la carpeta `Necronomicon Launcher` y abre `Necronomicon Launcher.exe`.
 
 ### Windows dice que protegió mi PC
 
@@ -29,7 +31,7 @@ pago. Elige "Más información" y luego "Ejecutar de todas formas".
 Si quieres asegurarte antes de que el archivo es el original, abre PowerShell en la carpeta
 donde lo bajaste y escribe esto, con el nombre de tu archivo:
 
-    Get-FileHash GestorMods-0.7.4.zip
+    Get-FileHash NecronomiconLauncher-0.8.0.zip
 
 El resultado tiene que ser igual al código sha256 que GitHub muestra junto al archivo, en
 "Assets". Da igual si unas letras salen en mayúsculas y otras en minúsculas.
