@@ -1,4 +1,4 @@
-Gestor de mods accesible
+Necronomicón Launcher
 Copyright (c) 2026 lucifernava. Todos los derechos reservados.
 
 Uso gratuito:
@@ -13,7 +13,7 @@ No está permitido, sin permiso escrito del autor:
   permitan las licencias de los componentes de terceros (por ejemplo, la
   GNU LGPL permite reemplazar sus bibliotecas y depurar ese cambio).
 
-Página oficial: https://github.com/lucifernava/gestor-mods-accesible
+Página oficial: https://github.com/lucifernava/necronomicon-launcher
 
 El programa se ofrece "tal cual", sin garantía de ningún tipo. El autor no se
 hace responsable de daños en juegos, archivos o equipos. Antes de cambiar
