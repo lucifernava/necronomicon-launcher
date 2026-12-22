@@ -1,8 +1,8 @@
-Componentes de terceros incluidos en el Gestor de mods accesible
+Componentes de terceros incluidos en Necronomicón Launcher
 ================================================================
 
 Estos componentes conservan sus propias licencias. Las restricciones de
-LICENCIA.txt se aplican solo al código propio del Gestor de mods accesible.
+LICENCIA.txt se aplican solo al código propio de Necronomicón Launcher.
 
 7-Zip (7z.exe y 7z.dll)
   Copyright (C) 1999-2025 Igor Pavlov. https://www.7-zip.org
