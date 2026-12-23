@@ -32,7 +32,7 @@ pago. Elige "Más información" y luego "Ejecutar de todas formas".
 Si quieres asegurarte antes de que el archivo es el original, abre PowerShell en la carpeta
 donde lo bajaste y escribe esto, con el nombre de tu archivo:
 
-    Get-FileHash NecronomiconLauncher-0.9.1.zip
+    Get-FileHash NecronomiconLauncher-0.9.2.zip
 
 El resultado tiene que ser igual al código sha256 que GitHub muestra junto al archivo, en
 "Assets". Da igual si unas letras salen en mayúsculas y otras en minúsculas.
@@ -59,7 +59,7 @@ Generales:
 - Tecla de aplicaciones o Mayúsculas+F10 sobre una lista: menú con sus acciones.
 
 Pestaña Mods:
-- Alt+T: vista (Todos, Instalados, No instalados, Con actualización, Solo beta, Sin beta). Control+Mayúsculas+1 a 6: cambiar de vista directamente.
+- Alt+T: vista (Todos, Instalados, No instalados, Con actualización, Solo beta, Sin beta, Novedades: lo agregado hace poco). Control+Mayúsculas+1 a 7: cambiar de vista directamente.
 - Alt+J: elegir el juego. Control+F o Alt+B: buscar un mod.
 - Alt+E: elegir el idioma de los mods.
 - Intro o Alt+N: información del mod.
