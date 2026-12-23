@@ -32,7 +32,7 @@ certificate. Choose "More info" and then "Run anyway".
 If you want to make sure first that the file is the original one, open PowerShell in the folder
 where you downloaded it and type this, with the name of your file:
 
-    Get-FileHash NecronomiconLauncher-0.9.0.zip
+    Get-FileHash NecronomiconLauncher-0.9.1.zip
 
 The result has to match the sha256 code GitHub shows next to the file, under "Assets". It does
 not matter if some letters are uppercase and others lowercase.
