@@ -32,7 +32,7 @@ pago. Elige "Más información" y luego "Ejecutar de todas formas".
 Si quieres asegurarte antes de que el archivo es el original, abre PowerShell en la carpeta
 donde lo bajaste y escribe esto, con el nombre de tu archivo:
 
-    Get-FileHash NecronomiconLauncher-0.9.0.zip
+    Get-FileHash NecronomiconLauncher-0.9.1.zip
 
 El resultado tiene que ser igual al código sha256 que GitHub muestra junto al archivo, en
 "Assets". Da igual si unas letras salen en mayúsculas y otras en minúsculas.
