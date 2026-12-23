@@ -32,7 +32,7 @@ certificate. Choose "More info" and then "Run anyway".
 If you want to make sure first that the file is the original one, open PowerShell in the folder
 where you downloaded it and type this, with the name of your file:
 
-    Get-FileHash NecronomiconLauncher-0.9.1.zip
+    Get-FileHash NecronomiconLauncher-0.9.2.zip
 
 The result has to match the sha256 code GitHub shows next to the file, under "Assets". It does
 not matter if some letters are uppercase and others lowercase.
@@ -61,8 +61,8 @@ General:
 - Applications key or Shift+F10 on a list: menu with its actions.
 
 Mods tab:
-- Alt+W: view (All, Installed, Not installed, With updates, Beta only, No beta).
-  Control+Shift+1 to 6: change the view directly.
+- Alt+W: view (All, Installed, Not installed, With updates, Beta only, No beta,
+  What's new: recently added). Control+Shift+1 to 7: change the view directly.
 - Alt+A: choose the game. Control+F or Alt+E: search for a mod.
 - Alt+O: choose the language of the mods.
 - Enter or Alt+N: mod information.
