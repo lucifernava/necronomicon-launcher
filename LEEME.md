@@ -13,6 +13,7 @@ Lo que hace por ti:
 - Baja los mods de un catálogo firmado y comprueba cada archivo antes de instalarlo.
 - Guarda una copia de lo que va a cambiar. Si algo sale mal, tu juego vuelve a como estaba.
 - Te avisa cuando sale una versión nueva de un mod o del programa.
+- Te deja proponer mods que faltan en el catálogo, sin crear ninguna cuenta.
 - Algunos mods son ports para PC que necesitan tu propia imagen de disco (Mario Kart Wii,
   Melee, Tenkaichi 3, Mortal Kombat 9). El programa mira si es la región correcta y no la modifica.
 
@@ -32,7 +33,7 @@ pago. Elige "Más información" y luego "Ejecutar de todas formas".
 Si quieres asegurarte antes de que el archivo es el original, abre PowerShell en la carpeta
 donde lo bajaste y escribe esto, con el nombre de tu archivo:
 
-    Get-FileHash NecronomiconLauncher-0.9.2.zip
+    Get-FileHash NecronomiconLauncher-0.10.0.zip
 
 El resultado tiene que ser igual al código sha256 que GitHub muestra junto al archivo, en
 "Assets". Da igual si unas letras salen en mayúsculas y otras en minúsculas.
@@ -49,10 +50,21 @@ Está en español y en inglés. La primera vez usa el español si tu Windows est
 no, el inglés. Si ya usabas el programa, sigue en español. Se cambia en el menú Ver, "Idioma del
 programa", y se nota al volver a abrirlo.
 
+## Proponer un mod
+
+¿Falta un mod? En la pestaña "Proponer un mod" (Control+3) escribes el juego, el nombre del mod y
+su enlace de descarga, y lo mandas. El juego puede ser cualquiera, aunque no esté en el catálogo.
+Si ya tienes el mod puesto, "Cargar mod" saca varios datos solo.
+
+Antes de mandar nada te enseña todo lo que va a salir de tu equipo. Va cifrado, por el servicio
+ntfy.sh, y no se manda el archivo del mod, ni tu nombre de usuario, ni tus carpetas. En la lista
+verás "Enviado", y "Listo" cuando me haya llegado; eso no quiere decir que esté aprobado. Reviso
+cada mod antes de ponerlo en el catálogo.
+
 ## Atajos de teclado
 
 Generales:
-- Control+Tab: cambiar entre las pestañas Mods y Juegos. Control+1 y Control+2: ir a cada una.
+- Control+Tab: cambiar entre las pestañas Mods, Juegos y Proponer un mod. Control+1, 2 y 3: ir a cada una.
 - Alt+L: ir a la lista. Alt+S: ir al campo Estado, donde queda el último mensaje.
 - Escape: detener una descarga o una búsqueda.
 - F1: ayuda con todos los atajos. Control+P: opciones. Alt+F4: salir.
@@ -72,6 +84,11 @@ Pestaña Juegos:
 - F5: buscar juegos automáticamente.
 - Control+O: elegir a mano la carpeta del juego, o la imagen de disco si el juego la usa. Control+R: quitar la carpeta elegida.
 - Control+E: abrir la carpeta en el Explorador. Control+B: carpetas donde buscar.
+
+Pestaña Proponer un mod:
+- Alt+O: cargar un mod nuevo. Alt+E: editarlo. Alt+B: borrarlo de la lista.
+- Alt+Q: revisar lo que se enviaría. Alt+P: enviarlo para revisión.
+- F5: preguntar si ya llegó.
 
 ## Licencia
 
