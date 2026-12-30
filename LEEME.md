@@ -33,7 +33,7 @@ pago. Elige "Más información" y luego "Ejecutar de todas formas".
 Si quieres asegurarte antes de que el archivo es el original, abre PowerShell en la carpeta
 donde lo bajaste y escribe esto, con el nombre de tu archivo:
 
-    Get-FileHash NecronomiconLauncher-0.10.0.zip
+    Get-FileHash NecronomiconLauncher-0.11.0.zip
 
 El resultado tiene que ser igual al código sha256 que GitHub muestra junto al archivo, en
 "Assets". Da igual si unas letras salen en mayúsculas y otras en minúsculas.
@@ -53,7 +53,7 @@ programa", y se nota al volver a abrirlo.
 ## Proponer un mod
 
 ¿Falta un mod? En la pestaña "Proponer un mod" (Control+3) escribes el juego, el nombre del mod y
-su enlace de descarga, y lo mandas. El juego puede ser cualquiera, aunque no esté en el catálogo.
+su enlace, y lo mandas (si no tienes enlace, di quién lo hizo). El juego puede ser cualquiera, aunque no esté en el catálogo.
 Si ya tienes el mod puesto, "Cargar mod" saca varios datos solo.
 
 Antes de mandar nada te enseña todo lo que va a salir de tu equipo. Va cifrado, por el servicio
