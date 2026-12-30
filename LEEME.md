@@ -33,7 +33,7 @@ pago. Elige "Más información" y luego "Ejecutar de todas formas".
 Si quieres asegurarte antes de que el archivo es el original, abre PowerShell en la carpeta
 donde lo bajaste y escribe esto, con el nombre de tu archivo:
 
-    Get-FileHash NecronomiconLauncher-0.11.0.zip
+    Get-FileHash NecronomiconLauncher-0.12.0.zip
 
 El resultado tiene que ser igual al código sha256 que GitHub muestra junto al archivo, en
 "Assets". Da igual si unas letras salen en mayúsculas y otras en minúsculas.
@@ -57,7 +57,8 @@ su enlace, y lo mandas (si no tienes enlace, di quién lo hizo). El juego puede 
 Si ya tienes el mod puesto, "Cargar mod" saca varios datos solo.
 
 Antes de mandar nada te enseña todo lo que va a salir de tu equipo. Va cifrado, por el servicio
-ntfy.sh, y no se manda el archivo del mod, ni tu nombre de usuario, ni tus carpetas. En la lista
+ntfy.sh, y no se mandan ni tu nombre de usuario ni tus carpetas. Si quieres, puedes
+adjuntar el mod en un zip de hasta 100 MB: se sube cifrado a Filebin y solo yo puedo abrirlo. En la lista
 verás "Enviado", y "Listo" cuando me haya llegado; eso no quiere decir que esté aprobado. Reviso
 cada mod antes de ponerlo en el catálogo.
 
