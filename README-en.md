@@ -33,7 +33,7 @@ certificate. Choose "More info" and then "Run anyway".
 If you want to make sure first that the file is the original one, open PowerShell in the folder
 where you downloaded it and type this, with the name of your file:
 
-    Get-FileHash NecronomiconLauncher-0.11.0.zip
+    Get-FileHash NecronomiconLauncher-0.12.0.zip
 
 The result has to match the sha256 code GitHub shows next to the file, under "Assets". It does
 not matter if some letters are uppercase and others lowercase.
@@ -59,7 +59,8 @@ its link, and send it (if you have no link, say who made it). It can be any game
 have the mod installed, "Load mod" fills in some details for you.
 
 Before sending anything it shows you everything that will leave your computer. It is encrypted and
-goes through the ntfy.sh service. The mod file, your user name and your folders are not sent. The
+goes through the ntfy.sh service. Your user name and your folders are not sent. If you want,
+you can attach the mod as a zip of up to 100 MB: it is uploaded encrypted to Filebin and only I can open it. The
 list will say "Sent", and "Done" once it has reached me; that does not mean it is approved. I review
 every mod before adding it to the catalog.
 
