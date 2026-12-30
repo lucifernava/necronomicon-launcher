@@ -33,7 +33,7 @@ certificate. Choose "More info" and then "Run anyway".
 If you want to make sure first that the file is the original one, open PowerShell in the folder
 where you downloaded it and type this, with the name of your file:
 
-    Get-FileHash NecronomiconLauncher-0.10.0.zip
+    Get-FileHash NecronomiconLauncher-0.11.0.zip
 
 The result has to match the sha256 code GitHub shows next to the file, under "Assets". It does
 not matter if some letters are uppercase and others lowercase.
@@ -55,7 +55,7 @@ Desktop shortcuts keep their Spanish names in every language: "accesible" means 
 ## Proposing a mod
 
 Is a mod missing? In the "Propose a mod" tab (Control+3) you type the game, the name of the mod and
-its download link, and send it. It can be any game, even if it is not in the catalog. If you already
+its link, and send it (if you have no link, say who made it). It can be any game, even if it is not in the catalog. If you already
 have the mod installed, "Load mod" fills in some details for you.
 
 Before sending anything it shows you everything that will leave your computer. It is encrypted and
